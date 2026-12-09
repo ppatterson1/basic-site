@@ -1,0 +1,172 @@
+/* Reset default browser spacing and set consistent box sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Set page-wide typography, background color, and text color matching index.html */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #FAF7F2;
+    color: #4A3F35;
+    line-height: 1.6;
+}
+
+/* Use a classic serif font for all headings */
+h1, h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #2B2118;
+}
+
+/* Style the header so the navigation bar sits at the top above the recipe title */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 20px 10px;
+    text-align: center;
+}
+
+/* Move the navigation bar above the h1 and subtitle */
+header nav {
+    order: -1;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Arrange the four navigation links evenly across the top using Flexbox */
+header nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+/* Style each navigation link as a rounded button matching the homepage */
+header nav a {
+    display: inline-block;
+    padding: 10px 28px;
+    background-color: #FFFFFF;
+    color: #2B2118;
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid #2B2118;
+    border-radius: 12px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Add a warm terracotta highlight when hovering over navigation buttons */
+header nav a:hover {
+    background-color: #C85A32;
+    border-color: #C85A32;
+    color: #FFFFFF;
+}
+
+/* Style the main recipe title box */
+header h1 {
+    font-size: 2.2rem;
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 8px;
+    padding: 10px 30px;
+    margin-bottom: 10px;
+}
+
+/* Style the recipe tagline directly below the main title */
+header p {
+    font-size: 1.05rem;
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 8px;
+    padding: 8px 36px;
+    color: #4A3F35;
+}
+
+/* Center the main recipe content column on the page */
+main {
+    max-width: 850px;
+    margin: 25px auto 50px;
+    padding: 0 20px;
+}
+
+/* Style every recipe section (About, Ingredients, Instructions) as a clean, balanced card */
+main section {
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 16px;
+    padding: 30px 35px;
+    margin-bottom: 28px;
+}
+
+/* Style section headings with the terracotta accent color */
+main section h2 {
+    font-size: 1.55rem;
+    color: #C85A32;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Center the recipe photo cleanly inside the About This Dish card */
+main section img {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: 270px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    border-radius: 16px;
+    border: 2px solid #2B2118;
+}
+
+/* Align description paragraphs cleanly */
+main section p {
+    font-size: 1.05rem;
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* Left-align Ingredients (ul) and Cooking Instructions (ol) so numbers and bullets line up neatly */
+main section ul,
+main section ol {
+    max-width: 620px;
+    margin: 0 auto;
+    padding-left: 28px;
+    text-align: left;
+    font-size: 1.05rem;
+}
+
+/* Add comfortable spacing between each ingredient and cooking step */
+main section li {
+    margin-bottom: 10px;
+    padding-left: 6px;
+}
+
+/* Style the page footer */
+footer {
+    text-align: center;
+    padding: 24px 20px;
+    background-color: #2B2118;
+    color: #FAF7F2;
+    font-size: 0.95rem;
+}
+
+/* Adjust spacing on smaller screens */
+@media (max-width: 768px) {
+    header nav ul {
+        justify-content: center;
+    }
+
+    main section {
+        padding: 22px 20px;
+    }
+
+    main section img {
+        height: 210px;
+    }
+}

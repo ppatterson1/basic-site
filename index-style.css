@@ -1,0 +1,192 @@
+/* Reset default browser spacing and set consistent box sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Set page-wide typography, background color, and text color */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #FAF7F2;
+    color: #4A3F35;
+    line-height: 1.6;
+}
+
+/* Use a classic serif font for all headings */
+h1, h2 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #2B2118;
+}
+
+/* Style the header so the navigation bar can sit at the top above the title */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 20px 10px;
+    text-align: center;
+}
+
+/* Move the navigation bar above the h1 and subtitle to match the wireframe */
+header nav {
+    order: -1;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Arrange the four navigation links evenly across the top using Flexbox */
+header nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+/* Style each navigation link as a rounded button matching the wireframe boxes */
+header nav a {
+    display: inline-block;
+    padding: 10px 28px;
+    background-color: #FFFFFF;
+    color: #2B2118;
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid #2B2118;
+    border-radius: 12px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Add a warm terracotta highlight when hovering over navigation buttons */
+header nav a:hover {
+    background-color: #C85A32;
+    border-color: #C85A32;
+    color: #FFFFFF;
+}
+
+/* Style the main site title box area to mirror the top wireframe bars */
+header h1 {
+    font-size: 2.2rem;
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 8px;
+    padding: 10px 30px;
+    margin-bottom: 10px;
+}
+
+/* Style the header tagline directly below the main title */
+header p {
+    font-size: 1.05rem;
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 8px;
+    padding: 8px 36px;
+    color: #4A3F35;
+}
+
+/* Center the main content column on the page */
+main {
+    max-width: 1000px;
+    margin: 20px auto 50px;
+    padding: 0 20px;
+}
+
+/* Style the intro and closing text-only sections (first and last sections) */
+main section:first-of-type,
+main section:last-of-type {
+    text-align: center;
+    max-width: 750px;
+    margin: 25px auto 35px;
+    padding: 20px 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2D9CE;
+    border-radius: 12px;
+}
+
+main section:first-of-type h2,
+main section:last-of-type h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+/* Use Flexbox on the three recipe sections to place the image on the left and text on the right */
+main section:nth-of-type(2),
+main section:nth-of-type(3),
+main section:nth-of-type(4) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    min-height: 220px;
+    padding: 25px 30px 25px 340px;
+    margin-bottom: 28px;
+    background-color: #FFFFFF;
+    border: 2px solid #E2D9CE;
+    border-radius: 16px;
+}
+
+/* Position each recipe image on the left side as a rounded rectangle matching the wireframe */
+main section img {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 280px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid #2B2118;
+}
+
+/* Style the recipe headings on the right side of each card */
+main section:nth-of-type(2) h2,
+main section:nth-of-type(3) h2,
+main section:nth-of-type(4) h2 {
+    font-size: 1.45rem;
+    margin-bottom: 8px;
+    color: #C85A32;
+}
+
+/* Style the recipe descriptions on the right side of each card */
+main section:nth-of-type(2) p,
+main section:nth-of-type(3) p,
+main section:nth-of-type(4) p {
+    font-size: 1rem;
+    color: #4A3F35;
+}
+
+/* Style the page footer */
+footer {
+    text-align: center;
+    padding: 24px 20px;
+    background-color: #2B2118;
+    color: #FAF7F2;
+    font-size: 0.95rem;
+}
+
+/* Adjust layout for smaller screens so images and text stack cleanly */
+@media (max-width: 768px) {
+    header nav ul {
+        justify-content: center;
+    }
+
+    main section:nth-of-type(2),
+    main section:nth-of-type(3),
+    main section:nth-of-type(4) {
+        padding: 20px;
+        min-height: auto;
+        text-align: center;
+    }
+
+    main section img {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 340px;
+        height: 200px;
+        margin: 0 auto 15px;
+    }
+}
